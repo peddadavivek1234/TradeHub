@@ -1,0 +1,117 @@
+/* Sidebar */
+
+.sidebar {
+  position: fixed;
+  top: 70px;              /* Navbar height */
+  left: 0;
+  width: 250px;
+  height: calc(100vh - 70px);
+  background: #111827;
+  border-right: 1px solid #1f2937;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+/* Scrollbar */
+
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 10px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Menu */
+
+.sidebar ul {
+  list-style: none;
+  padding: 20px 0;
+  margin: 0;
+}
+
+/* Menu Item */
+
+.sidebar ul li {
+  margin: 6px 12px;
+}
+
+/* Link */
+
+.sidebar ul li a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #d1d5db;
+  padding: 14px 18px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+
+.sidebar ul li a:hover {
+  background: #1f2937;
+  color: #60a5fa;
+  transform: translateX(5px);
+}
+
+/* Active */
+
+.sidebar ul li a.active {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 0 10px rgba(37, 99, 235, 0.4);
+}
+
+/* Icons */
+
+.sidebar ul li a span {
+  font-size: 18px;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .sidebar {
+    width: 220px;
+  }
+
+  .sidebar ul li a {
+    font-size: 15px;
+    padding: 12px 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 70px;
+  }
+
+  .sidebar ul li a {
+    justify-content: center;
+    padding: 14px;
+    font-size: 22px;
+  }
+
+  .sidebar ul li a {
+    overflow: hidden;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 576px) {
+  .sidebar {
+    display: none;
+  }
+}

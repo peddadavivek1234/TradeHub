@@ -1,0 +1,23 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    background:#071120;
+}
+
+body{
+    overflow-x:hidden;
+    background:#f5f7fa;
+}
+
+.app-layout{
+    display:flex;
+    margin-top:10px;
+}
+
+.page-content{
+    margin-left:250px;
+    width:calc(100% - 250px);
+    min-height:calc(100vh - 70px);
+    padding:25px;
+}

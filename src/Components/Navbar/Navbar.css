@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background: #071120;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 35px;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+}
+
+/* ================= LOGO ================= */
+
+.logo{
+    text-decoration: none;
+    color: white;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+/* ================= SEARCH ================= */
+
+.search-container{
+    position: relative;
+    width: 420px;
+}
+
+.search{
+    width: 100%;
+    height: 42px;
+    padding: 0 15px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    outline: none;
+    background: #1e293b;
+    color: #ffffff;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.search::placeholder{
+    color: #94a3b8;
+}
+
+.search:focus{
+    border-color: #38bdf8;
+    box-shadow: 0 0 8px rgba(56,189,248,.4);
+}
+
+/* ================= SEARCH RESULTS ================= */
+
+.search-results{
+    position: absolute;
+    top: 48px;
+    left: 0;
+    width: 100%;
+    max-height: 350px;
+    overflow-y: auto;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.5);
+    z-index: 9999;
+}
+
+/* Scrollbar */
+
+.search-results::-webkit-scrollbar{
+    width: 8px;
+}
+
+.search-results::-webkit-scrollbar-thumb{
+    background: #334155;
+    border-radius: 5px;
+}
+
+/* Search Item */
+
+.search-item{
+    padding: 12px 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #334155;
+    background: #0f172a;
+    transition: 0.3s;
+}
+
+.search-item:last-child{
+    border-bottom: none;
+}
+
+.search-item:hover{
+    background: #1e293b;
+}
+
+/* Stock Symbol */
+
+.search-item strong{
+    display: block;
+    color: #ffffff !important;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Stock Name */
+
+.search-item p{
+    margin-top: 4px;
+    color: #cbd5e1 !important;
+    font-size: 13px;
+    line-height: 18px;
+}
+
+/* Loading / No Stock */
+
+.search-item{
+    color: white;
+}
+
+/* ================= NAV LINKS ================= */
+
+.nav-links{
+    display: flex;
+    gap: 35px;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: .3s;
+}
+
+.nav-links a:hover{
+    color: #38bdf8;
+}
